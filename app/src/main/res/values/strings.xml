@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">GMaps Tile Overlay Demo</string>
+    <string name="settings_header">⚙ Settings</string>
+    <string name="label_tile_size">Tile size</string>
+    <string name="label_map_type">Map type</string>
+    <string name="label_show_grid">Show inner grid</string>
+    <string name="label_transparency">Overlay transparency</string>
+    <string name="label_refresh_mode">Refresh: clear cache</string>
+    <string name="hint_refresh_mode">On: clearTileCache() — Off: remove + recreate overlay</string>
+    <string name="btn_refresh">Recreate overlay</string>
+    <string name="btn_clear_cache">Clear tile cache</string>
+</resources>

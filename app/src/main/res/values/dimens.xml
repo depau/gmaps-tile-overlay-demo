@@ -1,0 +1,7 @@
+<resources>
+    <!-- Height of the collapsed bottom sheet peek area (just the header row) -->
+    <dimen name="bottom_sheet_peek_height">64dp</dimen>
+    <dimen name="header_font_size">18sp</dimen>
+    <dimen name="content_font_size">16sp</dimen>
+    <dimen name="hint_font_size">13sp</dimen>
+</resources>
